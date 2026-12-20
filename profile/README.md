@@ -13,7 +13,7 @@ prouve qu'elles ne paniquent pas, terminent et respectent leur spécification.
 | Projet | Rôle | État |
 |---|---|---|
 | [terminal](https://github.com/AVALON-NETWORK/terminal) | Terminal zsh, Oh My Zsh et tmux pour Debian et Ubuntu, installation idempotente et épinglée | Disponible |
-| Vérificateur `sudoers` / `sshd_config` | Contrôle et audit des fichiers de privilèges et du serveur SSH, par des parseurs prouvés | En préparation |
+| [verifconf](https://github.com/AVALON-NETWORK/verifconf) | Audit de `sshd_config` et de `sudoers` : analyse prouvée exacte selon sa spécification, et confrontée au vrai sshd et au vrai sudo | Disponible |
 | Extracteur tar sans traversée de chemins | Extraction prouvée sans écriture hors du dossier cible | Prévu |
 
 ## Principes
@@ -22,6 +22,9 @@ prouve qu'elles ne paniquent pas, terminent et respectent leur spécification.
   modèle de menace. Rattle est une préversion de recherche non auditée ; une
   preuve porte sur un modèle formel de x86 et de Linux, pas sur le processeur
   et le noyau eux-mêmes.
+- **Une spécification confrontée au vrai programme.** Une preuve ne vaut que
+  si la spécification décrit bien l'outil réel : la CI compare chaque modèle
+  au programme qu'il décrit, sur des fichiers aléatoires.
 - **Des preuves vérifiables par tous.** Spécifications et preuves sont dans le
   dépôt, et la CI les revérifie à chaque changement.
 - **Des binaires statiques et traçables.** Compilés en CI, avec attestation de
@@ -41,10 +44,11 @@ verified, proven not to panic, to terminate and to meet their specification.
 | Project | Purpose | Status |
 |---|---|---|
 | [terminal](https://github.com/AVALON-NETWORK/terminal) | zsh, Oh My Zsh and tmux for Debian and Ubuntu, idempotent and pinned setup | Available |
-| `sudoers` / `sshd_config` checker | Checks and audits privilege and SSH server configuration with proven parsers | In progress |
+| [verifconf](https://github.com/AVALON-NETWORK/verifconf) | Audits `sshd_config` and `sudoers`: analysis proven to match its specification exactly, and checked against the real sshd and sudo | Available |
 | Path-traversal-free tar extractor | Extraction proven never to write outside the target directory | Planned |
 
 Each project states what is proven and what is not. Rattle is an unaudited
 research preview, and a proof holds for a model of x86 and Linux, not for the
-real machine. Specifications and proofs live in each repository and are
+real machine. Each specification is also checked in CI against the real
+program it models. Specifications and proofs live in each repository and are
 rechecked in CI; static binaries are built in CI with provenance attestations.
