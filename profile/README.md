@@ -12,7 +12,7 @@ prouve qu'elles ne paniquent pas, terminent et respectent leur spécification.
 
 | Projet | Rôle | État |
 |---|---|---|
-| [terminal](https://github.com/AVALON-NETWORK/terminal) | Terminal zsh, Oh My Zsh et tmux pour Debian et Ubuntu, installation idempotente et épinglée | Disponible |
+| [terminal](https://github.com/AVALON-NETWORK/terminal) | Terminal complet pour Debian, Ubuntu, Arch Linux et CachyOS (zsh, tmux, Neovim, fzf…), installé en une commande, en ligne ou sans réseau | Disponible |
 | [verifconf](https://github.com/AVALON-NETWORK/verifconf) | Audit de `sshd_config` et de `sudoers` : analyse prouvée exacte selon sa spécification, et confrontée au vrai sshd et au vrai sudo | Disponible |
 | Extracteur tar sans traversée de chemins | Extraction prouvée sans écriture hors du dossier cible | Prévu |
 
@@ -43,7 +43,7 @@ verified, proven not to panic, to terminate and to meet their specification.
 
 | Project | Purpose | Status |
 |---|---|---|
-| [terminal](https://github.com/AVALON-NETWORK/terminal) | zsh, Oh My Zsh and tmux for Debian and Ubuntu, idempotent and pinned setup | Available |
+| [terminal](https://github.com/AVALON-NETWORK/terminal) | A complete terminal for Debian, Ubuntu, Arch Linux and CachyOS (zsh, tmux, Neovim, fzf…), installed with one command, online or offline | Available |
 | [verifconf](https://github.com/AVALON-NETWORK/verifconf) | Audits `sshd_config` and `sudoers`: analysis proven to match its specification exactly, and checked against the real sshd and sudo | Available |
 | Path-traversal-free tar extractor | Extraction proven never to write outside the target directory | Planned |
 
