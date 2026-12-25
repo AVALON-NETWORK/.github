@@ -1,0 +1,45 @@
+name: Rapport de défaut / Bug report
+description: Quelque chose ne fait pas ce qu'il devrait. / Something does not work as it should.
+title: "[défaut] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        En français ou en anglais. / French or English.
+
+        **Une faille de sécurité ne se signale pas ici** : onglet Security, « Report a vulnerability ».
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`./terminal.sh --version`, la version téléchargée de verifconf, ou le commit."
+      placeholder: "x.y.z"
+    validations:
+      required: true
+  - type: input
+    id: systeme
+    attributes:
+      label: Distribution
+      placeholder: "Debian 13, Ubuntu 24.04, Arch…"
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Ce que tu as fait / What you did
+      placeholder: La commande lancée, le fichier analysé (sans secret).
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que tu attendais / What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: obtenu
+    attributes:
+      label: Ce qui s'est passé / What happened
+      description: La sortie exacte, en texte.
+    validations:
+      required: true

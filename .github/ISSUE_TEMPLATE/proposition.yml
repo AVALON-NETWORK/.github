@@ -1,0 +1,22 @@
+name: Proposition / Feature request
+description: Une idée d'amélioration ou une nouvelle règle. / An improvement or a new rule.
+title: "[proposition] "
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Le besoin / The need
+      description: Le problème à résoudre, avant la solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: L'idée / The idea
+    validations:
+      required: true
+  - type: textarea
+    id: exemple
+    attributes:
+      label: Un exemple / An example
+      description: Une commande, un fichier de configuration, la sortie souhaitée.
